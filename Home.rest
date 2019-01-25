@@ -19,7 +19,9 @@ This is auto allocate dict and list like Perl.
 Restriction
 -------------
 
-The type of dict key is only strings.
+- The type of dict key is only strings.
+- Dict item is not allocated by dict.get method.
+- None value is not returned by autolist[number]. Instead, an emptyitem object is returned.
 
 Known issues
 --------------
